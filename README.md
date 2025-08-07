@@ -35,4 +35,46 @@ Stores product inventory.
 ---
 
 ### 💰 3. `sales` Table
-Records customer pu
+Records customer purchases.
+
+| Column Name  | Data Type     | Description                            |
+|--------------|---------------|----------------------------------------|
+| sale_id      | INT (PK)      | Unique sale ID                         |
+| customer_id  | INT (FK)      | Refers to the customer making purchase |
+| product_id   | INT (FK)      | Refers to the product being purchased  |
+| quantity     | INT           | Number of items bought                 |
+| total_amount | DECIMAL(10,2) | Total sale amount                      |
+| sale_date    | DATE          | Date of sale                           |
+
+> ✅ Foreign keys reference the `customers` and `products` tables to maintain relational integrity.
+
+---
+
+## 🔨 Features
+- Create and initialize a database (`salesDB`)
+- Create relational tables with primary and foreign key constraints
+- Insert test data into each table
+- Query sales data and customer-product relations
+
+---
+
+## 💾 Sample SQL Operations
+- `CREATE DATABASE salesDB;`
+- `CREATE TABLE customers (...)`
+- `INSERT INTO products (...)`
+- `SELECT * FROM sales;`
+
+---
+
+## 📁 File List
+- `salesDB_assignment.sql` – SQL file containing all schema and data
+- `README.md` – Documentation file (this)
+
+---
+
+## 🚀 How to Run
+1. Make sure **MySQL** is installed.
+2. Open terminal and run:
+   ```bash
+   mysql -u root -p < salesDB_assignment.sql
+
